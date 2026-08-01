@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="Assets/CSS/styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header id="header">
+        <div class="logo">
+            <h1>JECK</h1>
+        </div>
+        <nav class="navi">
+            <ul>
+                <li><a href="#intro">Home</a></li>
+                <li><a href="#about-me">About</a></li>
+                <li><a href="#Hobbies"></a></li>
+                <li><a href="#friends">Friends</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact" class="contact-button">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Intro Section -->
+    <section id="intro">
+        <div class="background-image"></div>
+        <div class="profile-wrapper">
+            <div class="profile-frame">
+                <img src="Images/Swing.gif" alt="Profile Picture of Jeck Noel">
+            </div>
+        </div>
+        <div class="intro-text">
+            <h1>Hello, I'm <span>Jeck Noel</span></h1>
+            <p>A student with a passion for creating and learning new technologies.</p>
+            <div class="buttons">
+                <button class="about-btn" onclick="location.href='#about-me'">About Me</button>
+                <button class="contact-btn" onclick="location.href='#contact'">Contact Me</button>
+            </div>
+        </div>
+    </section>
+    <!-- About Me Section -->
+    <section id="about-me">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>
+                    Hi! I'm Jeck Noel, a student passionate about Artificial Intelligence. 
+                    I enjoy learning, creating, and exploring the world of technology. 
+                    My goal is to keep improving and learning every day.
+                </p>
+                <button class="about-btn" onclick="alert('More about me coming soon!')">Learn More</button>
+            </div>
+            <div class="about-frame">
+                <img src="Images/Kiss.gif" alt="A creative image representing Jeck Noel">
+            </div>
+        </div>
+    </section>
+
+    <!--PROJECTS-->
+    <section id="Hobbies">
+        <div class="container">
+          <h2 class="section-title">Hobbies</h2>
+          <p class="section-description">What I love doing :</p>
+          <div class="Hobbies-grid">
+            <div class="Hobbies-card">
+              <img src="Images/Hiking.jpg" alt="Hobbies 1">
+              <h3>Hiking</h3>
+            </div>
+            <div class="Hobbies-card">
+              <img src="Images/Swimming.jpg" alt="Hobbies 2">
+              <h3>Swimming</h3>
+            </div>
+            <div class="Hobbies-card">
+              <img src="Images/dota pic.jpg" alt="Hobbies 3">
+              <h3>Playing Video Games</h3>
+            </div>
+            <div class="Hobbies-card">
+              <img src="Images/Coding.jpg" alt="Hobbies 4">
+              <h3>Learning to Code</h3>
+            </div>
+            <div class="Hobbies-card">
+              <img src="Images/music.gif" alt="Hobbies 5">
+              <h3>Listening To Music</h3>
+            </div>
+            <div class="Hobbies-card">
+              <img src="Images/late night walks.jpg" alt="Hobbies 6">
+              <h3>Late Night Walks</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--FRIEND SECTION-->
+    <section id="friends">
+        <div class="container">
+          <div class="section-header">
+            <i class="bi bi-bootstrap-fill bi-people"></i>
+            <h2 class="section-title">Friends</h2>
+          </div>
+          <p class="section-description">Connect with my awesome friends!</p>
+          <div class="friends-grid">
+            <!-- Friend 1 -->
+            <div class="friend-card">
+              <img src="Images/studyMark.webp" alt="Friend 1" class="friend-pic">
+              <h3>John Doe</h3>
+              <div class="social-links">
+                <a href="https://github.com/johndoe" target="_blank" class="social-icon">
+                  <i class="bi bi-github"></i>
+                </a>
+                <a href="https://twitter.com/johndoe" target="_blank" class="social-icon">
+                  <i class="bi bi-twitter"></i>
+                </a>
+                <a href="https://linkedin.com/in/johndoe" target="_blank" class="social-icon">
+                  <i class="bi bi-linkedin"></i>
+                </a>
+              </div>
+            </div>
+      
+            <!-- Friend 2 -->
+            <div class="friend-card">
+              <img src="images/Khem.jpg" alt="Friend 2" class="friend-pic">
+              <h3>Khem Cabutad</h3>
+              <div class="social-links">
+                <a href="https://github.com/StrayNight" target="_blank" class="social-icon">
+                  <i class="bi bi-github"></i>
+                </a>
+                <a href="https://www.facebook.com/Alamano030" target="_blank" class="social-icon">
+                  <i class="bi bi-facebook"></i>
+                </a>
+                <a href="https://instagram.com/Alamano030" target="_blank" class="social-icon">
+                  <i class="bi bi-instagram"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    <!-- Skill Section-->
+    <section id="skills">
+        <div class="skills-section" >
+            <h2> Skills </h2>
+        <div class="skills-containers">
+            <!-- Technical Skills -->
+            <div class="skills-container">
+                <h3>Technical Skills</h3>
+                <div id="technical-skills">
+                <!-- Dynamic Skills will be inserted here -->
+                </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="skills-container">
+                <h3>Soft Skills</h3>
+                <div id="soft-skills">
+                <!-- Dynamic Skills will be inserted here -->
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="contact-container">
+            <h2>Contact Me</h2>
+            <p>
+                If you'd like to collaborate or just say hi, feel free to reach out! 
+                You can email me directly or connect through my social profiles below.
+            </p>
+            <button class="contact-btn" onclick="alert('Email me at 2401104220@student.buksu.edu.ph')">Email Me</button>
+        </div>
+    </section>
+
+    <!-- JavaScript -->
+    <script src="Assets/JS/script.js"></script>
+</body>
+</html>
